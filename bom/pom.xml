@@ -107,7 +107,7 @@
 		<!-- Database -->
 		<mysqlConnectorVersion>9.7.0</mysqlConnectorVersion>
 		<mariadbClientVersion>3.5.11</mariadbClientVersion>
-		<postgresqlVersion>42.7.14</postgresqlVersion>
+		<postgresqlVersion>42.7.15</postgresqlVersion>
 		<liquibaseVersion>4.32.0</liquibaseVersion>
 
 		<!-- Other Runtime -->
