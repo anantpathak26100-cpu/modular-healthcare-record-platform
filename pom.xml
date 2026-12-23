@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <!--
 
     This Source Code Form is subject to the terms of the Mozilla Public License,
@@ -328,7 +328,7 @@
         <plugin>
           <groupId>org.sonarsource.scanner.maven</groupId>
           <artifactId>sonar-maven-plugin</artifactId>
-          <version>5.8.0.7211</version>
+          <version>5.9.0.7382</version>
         </plugin>
         <plugin>
           <groupId>org.jacoco</groupId>
